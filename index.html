@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link   rel="stylesheet" href="style.css">
+    <title>FORMULARIO</title>
+</head>
+<body>
+    <div class="contenedor">
+        <h2>FORMULARIO</h2>
+        <form action="procesar.html" method="POST" class="form">
+        <label for="usuario">Nombre de usuario (5 a 15 caracteres):</label>
+        <input type="text" id="usuario" name="usuario" required minlength="5" maxlength="15" class="validacion" placeholder="Escribe tu nombre" >
+        <label for="edad">Edad (Rango permitido de 18 a 99 años):</label>
+        <input type="number" id="edad" name="edad" required min="18" max="99" class="validacion" placeholder="Escribe tu edad" >
+        <label for="pais">País de residencia:</label>
+        <select id="pais" name="pais" required class="select-validacion">
+             <option value="" disabled selected hidden>Selecciona un país...</option>
+            <option value="MX">México</option>
+            <option value="CO">Colombia</option>
+            <option value="AR">Argentina</option>
+        </select>
+        <p>Tipo de cuenta:</p>
+        <input type="radio" id="cuenta-personal" name="tipo_cuenta" value="personal" required class="validacion">
+        <label for="cuenta-personal">Personal</label>
+
+        <input type="radio" id="cuenta-empresa" name="tipo_cuenta" value="empresa" required class="validacion">
+        <label for="cuenta-empresa">Empresarial</label>
+
+        <br><br>
+
+        <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
+        <label for="terminos">Acepto los términos y condiciones de la plataforma</label>
+        <span class="icono-validacion"></span>
+        <label for="comentarios">Comentarios o sugerencias (Máximo 200 caracteres):</label>
+        <textarea id="comentarios" name="comentarios" maxlength="200"></textarea>
+
+        <button type="submit">Enviar formulario</button>
+</form>
+    </div>
+</body>
+</html>

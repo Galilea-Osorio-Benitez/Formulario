@@ -1,0 +1,65 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+.contenedor{
+    background-color: #8faecf;
+    padding: 40px;
+    margin: 80px auto;
+    border-radius: 16px;
+    width: 1100px;
+}
+
+.validacion{
+    
+    background-size: 20px;
+    width: auto;
+    height: auto;
+    border-radius: 5px;
+    
+}
+
+.validacion:not(:placeholder-shown):invalid{
+    border-color: #ff4d4d;
+    background-image: url(cruz.png);
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+
+}
+
+.validacion:not(:placeholder-shown):valid{
+    border-color: #2ecc71;
+    background-image: url(cheque.png);
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
+
+.validacion:placeholder-shown {
+    border: 2px solid #ccc;
+}
+
+.select-validacion:invalid{
+    border: 2px solid #ccc;
+    color: #757575;
+}
+.select-validacion:not(:placeholder-shown):valid{
+    border-color: #2ecc71;
+    background-image: url(cheque.png);
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    -webkit-appearance: none;
+}
+.select-validacion {
+    padding: 10px 20px 10px 10px; 
+    border-radius: 5px;
+    outline: none;
+    background-size: 20px;
+    width: auto;
+    height: auto;
+}
